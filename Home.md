@@ -1,5 +1,11 @@
-Welcome to Blackcoin!
+#Welcome to the clams wiki!
 
-For more information on this software, please see the more active FAQ on the blackcoin subreddit.
+In the past CLAM didn't have a place for structured, persistent, user generated content:
+* Information in the thread on bitcointalk is not easily found
+* Issues in the issue tracker are not meant to be persistent
+* The website is too official to allow users to add content without review
 
-http://www.reddit.com/r/blackcoin/wiki/index
+Therefore it is proposed that this wiki is used to fill the cap.
+
+## Policy for appropriate content
+To be written.
