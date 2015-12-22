@@ -9,8 +9,8 @@ CLAM has its own testnet. It differs from mainnet in the following ways:
 
 ### Connecting to Testnet
 
-Make a folder 'testnet' inside the folder that holds your regular CLAM wallet.
-Make a file in there called 'clam.conf', as follows:
+Make a folder `testnet` inside the folder that holds your regular CLAM wallet.
+Make a file in there called `clam.conf`, as follows:
 
 ```
 testnet=1
@@ -19,7 +19,11 @@ rpcpassword=<your password here>
 addnode=54.247.189.77
 ```
 
-Then run `clam-qt -conf=testnet/clam.conf` to have it use that `clam.conf` file.
+Then run:
+
+    clam-qt -conf=testnet/clam.conf
+
+to have it use that `clam.conf` file.
 
 ### Testnet in a Box
 
