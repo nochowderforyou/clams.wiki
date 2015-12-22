@@ -1,6 +1,11 @@
-CLAM has its own testnet.
+CLAM has its own testnet. It differs from mainnet in the following ways:
 
-Run the client with the `-testnet` flag to connect to it.
+* The coins are intended to worthless, for testing only.
+* Coins only take 10 blocks to mature instead of 500 on mainnet.
+* Coins only have to be idle for 30 minutes before they can stake instead of 4 hours on mainnet.
+* The initial distribution was created by 300 proof-of-work blocks each creating 5000 CLAMs; this gives a total money supply of 1.5 million.
+* The P2P network connects on port 35714, instead of 31174.
+* The RPC client connects on port 35715, instead of 30174.
 
 ### Connecting to Testnet
 
@@ -18,7 +23,7 @@ Then run `clam-qt -conf=testnet/clam.conf` to have it use that `clam.conf` file.
 
 ### Testnet in a Box
 
-If you want to create your own testnet chain from scratch, you'll need to proof-of-work mine the first 300 blocks. Testnet PoW blocks are worth 5000 CLAMs each, and have a time-to-maturity of just 10 blocks, as opposed to 500 on mainnet.
+If you want to create your own testnet chain from scratch, you'll need to proof-of-work mine the first 300 blocks. Testnet PoW blocks are worth 5000 CLAMs each.
 
 https://github.com/pooler/cpuminer is capable of mining CLAM PoW blocks on your CPU:
 
