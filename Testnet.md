@@ -31,4 +31,4 @@ Build the miner, and run it like this:
 
     ./minerd --no-gbt --url http://127.0.0.1:35715 --user <user> --pass <pass> -a scrypt -D
 
-where <user> and <pass> are your username and password from your clam.conf file.
+where `<user>` and `<pass>` are your username and password from your clam.conf file.
