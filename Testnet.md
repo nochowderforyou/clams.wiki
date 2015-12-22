@@ -26,6 +26,23 @@ Then run:
 
 to have it use that `clam.conf` file.
 
+### Using `clamd` with Testnet
+
+Each time you use `clamd` to interact with a running testnet server you will need to specify the `-conf` flag so it knows you want to talk to the testnet server not the mainnet one:
+
+    clamd -conf=testnet/clam.conf getinfo
+
+You may find it convenient to set up an alias, for example:
+
+    alias cct='clamd -conf=testnet/clam.conf'
+    cct getinfo
+
+Staking is enabled by default. You can disable it with:
+
+    staking=0
+
+in `testnet/clam.conf`.
+
 ### Testnet in a Box
 
 If you want to create your own testnet chain from scratch, you'll need to proof-of-work mine the first 300 blocks. Testnet PoW blocks are worth 5000 CLAMs each.
