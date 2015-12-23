@@ -17,6 +17,7 @@ testnet=1
 rpcuser=clamrpc
 rpcpassword=<your password here>
 addnode=54.247.189.77
+addnode=khashier.com
 daemon=1
 ```
 
