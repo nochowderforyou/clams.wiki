@@ -16,8 +16,10 @@ Make a file in there called `clam.conf`, as follows (the `daemon=1` is optional,
 testnet=1
 rpcuser=clamrpc
 rpcpassword=<your password here>
-addnode=54.247.189.77
-addnode=khashier.com
+port=35714
+rpcport=35715
+addnode=54.247.189.77:35714
+addnode=khashier.com:35714
 daemon=1
 ```
 
