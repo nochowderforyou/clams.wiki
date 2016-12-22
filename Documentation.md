@@ -1,5 +1,5 @@
 # Documentation of the clamd client
-collected from various issues and post on [bitcointalk](https://bitcointalk.org/index.php?topic=623147):
+collected from various issues and posts on [bitcointalk](https://bitcointalk.org/index.php?topic=623147):
 
 ## commands
 The list of commands can be shown with running `clamd help`.
