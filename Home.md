@@ -7,5 +7,11 @@ In the past CLAM didn't have a place for structured, persistent, user generated 
 
 Therefore it is proposed that this wiki is used to fill the gap.
 
+## Overview
+
+[[Documentation]] lists various useful information collected from issues on github and forum posts.
+
+[[ListOfUsers]] lists entities open to trading CLAMs, sorted by geo location.
+
 ## Policy for appropriate content
 To be written.
